@@ -36,8 +36,7 @@
       color: #FFF5E6;
       margin-top: 18px;
     }
-
-    /* 共通のふにゃふにゃ形状 */
+    
     .blob {
       position: absolute;
       z-index: 1;
@@ -46,7 +45,6 @@
       height: 600px;
     }
 
-    /* 上段の3つ */
     .blob1 {
       top: -220px; left: 2%;
       background: rgba(255, 255, 255, 0.25);
@@ -62,8 +60,6 @@
       background: rgba(255, 255, 255, 0.2);
       clip-path: path("M 360 120 C 440 200 460 300 400 380 C 340 460 180 480 100 380 C 20 280 60 160 160 100 C 240 40 300 60 360 120 Z");
     }
-
-    /* 下段の3つ */
     .blob4 {
       bottom: -260px; left: 5%;
       background: rgba(255, 255, 255, 0.35);
@@ -80,7 +76,7 @@
       clip-path: path("M 400 100 C 460 160 460 280 380 360 C 300 440 160 460 80 360 C 0 260 80 140 160 100 C 240 60 320 60 400 100 Z");
     }
 
-    /* スマホ対応 */
+    
     @media (max-width: 768px) {
       .title { font-size: 48px; }
       .subtitle { font-size: 14px; }
@@ -97,7 +93,6 @@
     <div class="subtitle">自分の世界、もう一つ</div>
   </div>
 
-  <!-- 半透明のふにゃふにゃ形 -->
   <div class="blob blob1"></div>
   <div class="blob blob2"></div>
   <div class="blob blob3"></div>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChoMee Splash</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background-color: #F18C32;
+      font-family: 'Arial Rounded MT Bold', 'Helvetica Rounded', sans-serif;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      text-align: center;
+      z-index: 10;
+      position: relative;
+    }
+
+    .title {
+      font-size: 72px;
+      font-weight: bold;
+      color: #FFF5E6;
+      text-shadow: 6px 6px #d67428;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #FFF5E6;
+      margin-top: 18px;
+    }
+
+    /* 共通のふにゃふにゃ形状 */
+    .blob {
+      position: absolute;
+      z-index: 1;
+      background: rgba(255, 255, 255, 0.3);
+      width: 600px;
+      height: 600px;
+    }
+
+    /* 上段の3つ */
+    .blob1 {
+      top: -220px; left: 2%;
+      background: rgba(255, 255, 255, 0.25);
+      clip-path: path("M 400 150 C 480 240 440 360 350 400 C 260 440 120 380 90 280 C 60 180 160 60 260 90 C 320 100 330 60 400 150 Z");
+    }
+    .blob2 {
+      top: -250px; left: 30%;
+      background: rgba(255, 255, 255, 0.3);
+      clip-path: path("M 350 100 C 450 140 500 260 460 350 C 420 440 280 480 160 420 C 40 360 20 220 100 140 C 160 80 260 60 350 100 Z");
+    }
+    .blob3 {
+      top: -230px; left: 60%;
+      background: rgba(255, 255, 255, 0.2);
+      clip-path: path("M 360 120 C 440 200 460 300 400 380 C 340 460 180 480 100 380 C 20 280 60 160 160 100 C 240 40 300 60 360 120 Z");
+    }
+
+    /* 下段の3つ */
+    .blob4 {
+      bottom: -260px; left: 5%;
+      background: rgba(255, 255, 255, 0.35);
+      clip-path: path("M 380 120 C 460 180 480 280 420 360 C 360 440 220 460 140 380 C 60 300 40 200 120 140 C 200 80 300 70 380 120 Z");
+    }
+    .blob5 {
+      bottom: -320px; left: 35%;
+      background: rgba(255, 255, 255, 0.3);
+      clip-path: path("M 360 140 C 440 200 460 300 420 380 C 380 460 220 480 140 400 C 60 320 60 200 140 140 C 200 80 280 100 360 140 Z");
+    }
+    .blob6 {
+      bottom: -300px; left: 60%;
+      background: rgba(255, 255, 255, 0.25);
+      clip-path: path("M 400 100 C 460 160 460 280 380 360 C 300 440 160 460 80 360 C 0 260 80 140 160 100 C 240 60 320 60 400 100 Z");
+    }
+
+    /* スマホ対応 */
+    @media (max-width: 768px) {
+      .title { font-size: 48px; }
+      .subtitle { font-size: 14px; }
+      .blob {
+        width: 350px;
+        height: 350px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="title">ChoMee</div>
+    <div class="subtitle">自分の世界、もう一つ</div>
+  </div>
+
+  <!-- 半透明のふにゃふにゃ形 -->
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+  <div class="blob blob4"></div>
+  <div class="blob blob5"></div>
+  <div class="blob blob6"></div>
+</body>
+</html>
